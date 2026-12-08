@@ -1,0 +1,98 @@
+{
+  "regiao": "GOIÁS",
+  "tipo_regiao": "estado",
+  "uf_filtro": null,
+  "data_inicio": "01/08/2024",
+  "data_fim": "31/10/2024",
+  "n_dias": 92,
+  "total_focos": 4682,
+  "dias_com_fogo": 80,
+  "pct_dias_com_fogo": 86.95652173913044,
+  "media_diaria": 50.891304347826086,
+  "media_dias_ativos": 58.525,
+  "dia_pico": "09/09/2024",
+  "focos_pico": 639,
+  "top3_focos": 1582,
+  "pct_top3": 33.788979068774026,
+  "mes_critico": "setembro/2024",
+  "mes_critico_focos": 3111,
+  "mes_critico_pct": 66.44596326356258,
+  "tendencia": "redução expressiva (-72%; 3.658 focos na 1ª metade e 1.024 focos na 2ª)",
+  "biomas": [
+    [
+      "Cerrado",
+      4473,
+      95.53609568560444
+    ],
+    [
+      "Mata Atlântica",
+      209,
+      4.463904314395557
+    ]
+  ],
+  "top_municipios": [
+    [
+      "Jataí",
+      434,
+      9.269542930371637
+    ],
+    [
+      "Rio Verde",
+      339,
+      7.240495514737291
+    ],
+    [
+      "Mineiros",
+      239,
+      5.104656129859034
+    ],
+    [
+      "Itumbiara",
+      155,
+      3.310551046561298
+    ],
+    [
+      "Formosa",
+      154,
+      3.289192652712516
+    ]
+  ],
+  "turno_predominante": "17h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 92,
+    "mp_medio": 21.643586956521737,
+    "mp_mediana": 15.965,
+    "mp_max": 115.9,
+    "mp_max_data": "04/09/2024",
+    "mp_max_focos_no_dia": 369,
+    "classificacao_pico": "Péssima / Crítica",
+    "classificacao_media": "Moderada (acima da OMS)",
+    "dias_acima_oms": 48,
+    "pct_acima_oms": 52.17391304347826,
+    "dias_ruins_ou_piores": 31,
+    "correlacoes": {
+      "0": [
+        0.28957523558380666,
+        0.005113674925685149
+      ],
+      "1": [
+        0.2470806195575347,
+        0.018218362223668353
+      ],
+      "2": [
+        0.37809241003146987,
+        0.0002386561665840418
+      ]
+    },
+    "melhor_lag": 2,
+    "melhor_rho": 0.37809241003146987,
+    "melhor_p": 0.0002386561665840418,
+    "mp_com_fogo": 22.7665,
+    "mp_sem_fogo": 14.157499999999999,
+    "transporte_regional": false
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}

@@ -1,0 +1,67 @@
+{
+  "regiao": "BRASÍLIA (DISTRITO FEDERAL)",
+  "tipo_regiao": "municipio",
+  "uf_filtro": "DISTRITO FEDERAL",
+  "data_inicio": "01/01/2025",
+  "data_fim": "31/12/2025",
+  "n_dias": 365,
+  "total_focos": 234,
+  "dias_com_fogo": 55,
+  "pct_dias_com_fogo": 15.068493150684931,
+  "media_diaria": 0.6410958904109589,
+  "media_dias_ativos": 4.254545454545455,
+  "dia_pico": "29/09/2025",
+  "focos_pico": 17,
+  "top3_focos": 48,
+  "pct_top3": 20.51282051282051,
+  "mes_critico": "agosto/2025",
+  "mes_critico_focos": 75,
+  "mes_critico_pct": 32.05128205128205,
+  "tendencia": "alta expressiva (+970%; 20 focos na 1ª metade e 214 focos na 2ª)",
+  "biomas": [
+    [
+      "Cerrado",
+      234,
+      100.0
+    ]
+  ],
+  "top_municipios": [],
+  "turno_predominante": "18h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 364,
+    "mp_medio": 13.083956043956043,
+    "mp_mediana": 11.719999999999999,
+    "mp_max": 87.06,
+    "mp_max_data": "13/09/2025",
+    "mp_max_focos_no_dia": 0,
+    "classificacao_pico": "Péssima / Crítica",
+    "classificacao_media": "Boa (dentro do limite OMS)",
+    "dias_acima_oms": 91,
+    "pct_acima_oms": 25.0,
+    "dias_ruins_ou_piores": 15,
+    "correlacoes": {
+      "0": [
+        0.2686811797393724,
+        1.9453390986002966e-07
+      ],
+      "1": [
+        0.13052887366548618,
+        0.01281069081627027
+      ],
+      "2": [
+        0.1301175513281551,
+        0.013225645734771209
+      ]
+    },
+    "melhor_lag": 0,
+    "melhor_rho": 0.2686811797393724,
+    "melhor_p": 1.9453390986002966e-07,
+    "mp_com_fogo": 19.03327272727273,
+    "mp_sem_fogo": 12.025016181229772,
+    "transporte_regional": true
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}

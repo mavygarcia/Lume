@@ -1,0 +1,103 @@
+{
+  "regiao": "Mato Grosso (MT)",
+  "tipo_regiao": "estado",
+  "uf_filtro": null,
+  "data_inicio": "01/01/2024",
+  "data_fim": "31/12/2024",
+  "n_dias": 366,
+  "total_focos": 50551,
+  "dias_com_fogo": 338,
+  "pct_dias_com_fogo": 92.34972677595628,
+  "media_diaria": 138.11748633879782,
+  "media_dias_ativos": 149.55917159763314,
+  "dia_pico": "09/09/2024",
+  "focos_pico": 2124,
+  "top3_focos": 5816,
+  "pct_top3": 11.505212557615081,
+  "mes_critico": "setembro/2024",
+  "mes_critico_focos": 19964,
+  "mes_critico_pct": 39.492789460149154,
+  "tendencia": "alta expressiva (+368%; 8.893 focos na 1ª metade e 41.658 focos na 2ª)",
+  "biomas": [
+    [
+      "Amazônia",
+      25282,
+      50.012858301517284
+    ],
+    [
+      "Cerrado",
+      18929,
+      37.44535221855156
+    ],
+    [
+      "Pantanal",
+      6340,
+      12.54178947993116
+    ]
+  ],
+  "top_municipios": [
+    [
+      "Cáceres",
+      2836,
+      5.610175862000752
+    ],
+    [
+      "Colniza",
+      2686,
+      5.313445826986608
+    ],
+    [
+      "Barão De Melgaço",
+      2022,
+      3.9999208719906627
+    ],
+    [
+      "Peixoto De Azevedo",
+      1598,
+      3.1611639730173486
+    ],
+    [
+      "Marcelândia",
+      1340,
+      2.6507883127930207
+    ]
+  ],
+  "turno_predominante": "18h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 365,
+    "mp_medio": 28.798602739726032,
+    "mp_mediana": 11.51,
+    "mp_max": 330.78,
+    "mp_max_data": "07/09/2024",
+    "mp_max_focos_no_dia": 1893,
+    "classificacao_pico": "Péssima / Crítica",
+    "classificacao_media": "Ruim",
+    "dias_acima_oms": 120,
+    "pct_acima_oms": 32.87671232876712,
+    "dias_ruins_ou_piores": 76,
+    "correlacoes": {
+      "0": [
+        0.5511496660703364,
+        2.1767635873374197e-30
+      ],
+      "1": [
+        0.5194209309633235,
+        1.537340173052013e-26
+      ],
+      "2": [
+        0.5652407124061429,
+        4.942604403821837e-32
+      ]
+    },
+    "melhor_lag": 2,
+    "melhor_rho": 0.5652407124061429,
+    "melhor_p": 4.942604403821837e-32,
+    "mp_com_fogo": 30.073916913946587,
+    "mp_sem_fogo": 13.449285714285717,
+    "transporte_regional": false
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}

@@ -1,0 +1,67 @@
+{
+  "regiao": "Goiania (GO)",
+  "tipo_regiao": "municipio",
+  "uf_filtro": "GOIAS",
+  "data_inicio": "01/01/2024",
+  "data_fim": "31/12/2024",
+  "n_dias": 366,
+  "total_focos": 50,
+  "dias_com_fogo": 23,
+  "pct_dias_com_fogo": 6.284153005464481,
+  "media_diaria": 0.1366120218579235,
+  "media_dias_ativos": 2.1739130434782608,
+  "dia_pico": "20/08/2024",
+  "focos_pico": 6,
+  "top3_focos": 15,
+  "pct_top3": 30.0,
+  "mes_critico": "setembro/2024",
+  "mes_critico_focos": 23,
+  "mes_critico_pct": 46.0,
+  "tendencia": "alta expressiva (+4.800%; 1 foco na 1ª metade e 49 focos na 2ª)",
+  "biomas": [
+    [
+      "Cerrado",
+      50,
+      100.0
+    ]
+  ],
+  "top_municipios": [],
+  "turno_predominante": "17h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 365,
+    "mp_medio": 14.427342465753426,
+    "mp_mediana": 11.32,
+    "mp_max": 154.84,
+    "mp_max_data": "04/09/2024",
+    "mp_max_focos_no_dia": 3,
+    "classificacao_pico": "Péssima / Crítica",
+    "classificacao_media": "Boa (dentro do limite OMS)",
+    "dias_acima_oms": 89,
+    "pct_acima_oms": 24.383561643835616,
+    "dias_ruins_ou_piores": 31,
+    "correlacoes": {
+      "0": [
+        0.21324078873326385,
+        4.0027143429122964e-05
+      ],
+      "1": [
+        0.1803906507761472,
+        0.000543780859521883
+      ],
+      "2": [
+        0.1836390678888651,
+        0.0004369814719908735
+      ]
+    },
+    "melhor_lag": 0,
+    "melhor_rho": 0.21324078873326385,
+    "melhor_p": 4.0027143429122964e-05,
+    "mp_com_fogo": 34.42173913043478,
+    "mp_sem_fogo": 13.082690058479532,
+    "transporte_regional": false
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}

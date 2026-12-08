@@ -1,0 +1,72 @@
+{
+  "regiao": "CUIABÁ (MATO GROSSO)",
+  "tipo_regiao": "municipio",
+  "uf_filtro": "MATO GROSSO",
+  "data_inicio": "01/01/2024",
+  "data_fim": "31/12/2024",
+  "n_dias": 366,
+  "total_focos": 607,
+  "dias_com_fogo": 65,
+  "pct_dias_com_fogo": 17.759562841530055,
+  "media_diaria": 1.6584699453551912,
+  "media_dias_ativos": 9.338461538461539,
+  "dia_pico": "09/09/2024",
+  "focos_pico": 68,
+  "top3_focos": 165,
+  "pct_top3": 27.182866556836906,
+  "mes_critico": "setembro/2024",
+  "mes_critico_focos": 324,
+  "mes_critico_pct": 53.37726523887974,
+  "tendencia": "alta expressiva (+2.690%; 21 focos na 1ª metade e 586 focos na 2ª)",
+  "biomas": [
+    [
+      "Cerrado",
+      597,
+      98.35255354200989
+    ],
+    [
+      "Pantanal",
+      10,
+      1.6474464579901154
+    ]
+  ],
+  "top_municipios": [],
+  "turno_predominante": "18h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 365,
+    "mp_medio": 34.93076712328767,
+    "mp_mediana": 10.79,
+    "mp_max": 767.38,
+    "mp_max_data": "10/09/2024",
+    "mp_max_focos_no_dia": 38,
+    "classificacao_pico": "Péssima / Crítica",
+    "classificacao_media": "Ruim",
+    "dias_acima_oms": 107,
+    "pct_acima_oms": 29.315068493150687,
+    "dias_ruins_ou_piores": 79,
+    "correlacoes": {
+      "0": [
+        0.40246400118247005,
+        1.207632907631657e-15
+      ],
+      "1": [
+        0.4047235100772059,
+        8.856656765704821e-16
+      ],
+      "2": [
+        0.41334456180816714,
+        2.060021603855444e-16
+      ]
+    },
+    "melhor_lag": 2,
+    "melhor_rho": 0.41334456180816714,
+    "melhor_p": 2.060021603855444e-16,
+    "mp_com_fogo": 109.43030769230768,
+    "mp_sem_fogo": 18.7892,
+    "transporte_regional": false
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}

@@ -1,0 +1,103 @@
+{
+  "regiao": "BAHIA",
+  "tipo_regiao": "estado",
+  "uf_filtro": null,
+  "data_inicio": "01/01/2024",
+  "data_fim": "31/12/2024",
+  "n_dias": 366,
+  "total_focos": 9160,
+  "dias_com_fogo": 307,
+  "pct_dias_com_fogo": 83.87978142076503,
+  "media_diaria": 25.027322404371585,
+  "media_dias_ativos": 29.8371335504886,
+  "dia_pico": "23/09/2024",
+  "focos_pico": 221,
+  "top3_focos": 638,
+  "pct_top3": 6.965065502183405,
+  "mes_critico": "setembro/2024",
+  "mes_critico_focos": 2753,
+  "mes_critico_pct": 30.054585152838424,
+  "tendencia": "alta expressiva (+300%; 1.832 focos na 1ª metade e 7.328 focos na 2ª)",
+  "biomas": [
+    [
+      "Cerrado",
+      4428,
+      48.340611353711786
+    ],
+    [
+      "Caatinga",
+      3288,
+      35.89519650655022
+    ],
+    [
+      "Mata Atlântica",
+      1444,
+      15.764192139737993
+    ]
+  ],
+  "top_municipios": [
+    [
+      "Formosa Do Rio Preto",
+      716,
+      7.816593886462882
+    ],
+    [
+      "Cocos",
+      581,
+      6.342794759825328
+    ],
+    [
+      "São Desidério",
+      535,
+      5.8406113537117905
+    ],
+    [
+      "Santa Rita De Cássia",
+      308,
+      3.3624454148471616
+    ],
+    [
+      "Jaborandi",
+      276,
+      3.0131004366812224
+    ]
+  ],
+  "turno_predominante": "17h UTC (passagem típica do satélite de referência)",
+  "extras": {},
+  "qualidade_ar": {
+    "dias_monitorados": 3,
+    "mp_medio": 13.166666666666666,
+    "mp_mediana": 12.5,
+    "mp_max": 18.0,
+    "mp_max_data": "02/01/2024",
+    "mp_max_focos_no_dia": 5,
+    "classificacao_pico": "Moderada (acima da OMS)",
+    "classificacao_media": "Boa (dentro do limite OMS)",
+    "dias_acima_oms": 1,
+    "pct_acima_oms": 33.33333333333333,
+    "dias_ruins_ou_piores": 0,
+    "correlacoes": {
+      "0": [
+        null,
+        null
+      ],
+      "1": [
+        null,
+        null
+      ],
+      "2": [
+        null,
+        null
+      ]
+    },
+    "melhor_lag": 0,
+    "melhor_rho": null,
+    "melhor_p": null,
+    "mp_com_fogo": 13.166666666666666,
+    "mp_sem_fogo": null,
+    "transporte_regional": false
+  },
+  "nivel_alerta": "CRÍTICO",
+  "justificativa_alerta": "elevada incidência de queimadas associada a episódios agudos de degradação da qualidade do ar",
+  "comparacao_anual": null
+}
